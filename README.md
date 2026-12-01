@@ -116,7 +116,7 @@ placed in a single AZ the way a subnet is.
 ### Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9.0 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0 |
 | <a name="requirement_tagger"></a> [tagger](#requirement\_tagger) | >= 0.1.0 |
@@ -124,13 +124,13 @@ placed in a single AZ the way a subnet is.
 ### Modules
 
 | Name | Source | Version |
-|------|--------|---------|
+| ---- | ------ | ------- |
 | <a name="module_tagger"></a> [tagger](#module\_tagger) | rafalmasiarek/tagger/null | >= 0.5.0 |
 
 ### Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [aws_route.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route) | resource |
 | [aws_route_table.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table) | resource |
 | [aws_route_table_association.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route_table_association) | resource |
@@ -140,7 +140,7 @@ placed in a single AZ the way a subnet is.
 ### Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_az_code_overrides"></a> [az\_code\_overrides](#input\_az\_code\_overrides) | Per-AZ override for az\_code\_table, e.g. { "eu-central-1a" = "eu1" }. Only used when az\_name\_attribute = true. | `map(string)` | `{}` | no |
 | <a name="input_az_name_attribute"></a> [az\_name\_attribute](#input\_az\_name\_attribute) | Add a short AZ code (e.g. euc1a) as a name\_prefix attribute to every subnet - the code comes before the subnet's own name, e.g. acme-prod-euc1a-public-a. Default false - no change to existing naming. | `bool` | `false` | no |
 | <a name="input_ipv4_base_cidr_block"></a> [ipv4\_base\_cidr\_block](#input\_ipv4\_base\_cidr\_block) | Base IPv4 CIDR to auto-slice via cidrsubnet(), for any subnet\_groups entry that omits its own cidr\_block. Required if any entry omits cidr\_block. | `string` | `null` | no |
@@ -157,7 +157,7 @@ placed in a single AZ the way a subnet is.
 ### Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_endpoint_subnet_ids"></a> [endpoint\_subnet\_ids](#output\_endpoint\_subnet\_ids) | Subnet IDs where role = "endpoint" (dedicated to VPC endpoints). |
 | <a name="output_isolated_subnet_ids"></a> [isolated\_subnet\_ids](#output\_isolated\_subnet\_ids) | Subnet IDs where role = "isolated" (no internet egress). |
 | <a name="output_private_subnet_ids"></a> [private\_subnet\_ids](#output\_private\_subnet\_ids) | Subnet IDs where role = "private" (NAT-routed). |
